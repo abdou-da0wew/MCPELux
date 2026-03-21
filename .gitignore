@@ -1,0 +1,11 @@
+build/
+*.o
+*.a
+*.so
+*.cmake
+CMakeCache.txt
+CMakeFiles/
+.DS_Store
+*.user
+*.qmlc
+*.jsc

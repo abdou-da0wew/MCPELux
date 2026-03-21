@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=MCPELux
+Comment=Play Minecraft: Bedrock Edition on Linux — APK import always available
+Exec=mcpelauncher-ui-qt %U
+Icon=mcpelauncher-ui-qt
+MimeType=application/zip;application/vnd.android.package-archive;
+Type=Application
+Categories=Game;
+Terminal=false
+StartupWMClass=MCPELux
